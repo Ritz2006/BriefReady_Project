@@ -417,9 +417,9 @@ return <>
 <div className="profile-contact">
 <div><div className="eyebrow">HAVE A PROJECT IN MIND?</div><h3>Tell me a little about it.</h3><p>Share what you know so far. We can work through the details together.</p></div>
 {sent?<div className="success-box"><Check/> Enquiry received in the local demo workspace.</div>:<form onSubmit={submit}>
-<Field label="Your name" name="name" value={form.name} onChange={e=>setForm({...form,name:e.target.value})} required/>
-<Field label="Email address" name="email" value={form.email} onChange={e=>setForm({...form,email:e.target.value})} required/>
-<Field label="Project title" name="project_title" value={form.project_title} onChange={e=>setForm({...form,project_title:e.target.value})} required/>
+<Field label="Your name" name="name" value={form.name} onChange={(e: import("react").ChangeEvent<HTMLInputElement>) => setForm({...form,name:e.target.value})} required/>
+<Field label="Email address" name="email" value={form.email} onChange={(e: import("react").ChangeEvent<HTMLInputElement>) => setForm({...form,email:e.target.value})} required/>
+<Field label="Project title" name="project_title" value={form.project_title} onChange={(e: import("react").ChangeEvent<HTMLInputElement>) => setForm({...form,project_title:e.target.value})} required/>
 <label className="field"><span>Tell me about your project</span><textarea required minLength={10} rows={4} value={form.description} onChange={e=>setForm({...form,description:e.target.value})}/></label>
 <Button>Send enquiry <ArrowRight size={15}/></Button>
 </form>}
