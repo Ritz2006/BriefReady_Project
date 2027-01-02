@@ -8,7 +8,7 @@ BriefReady is a freelancer-focused portal designed to make the early stages of w
 
 # Live Application
 
-**Deployed Website:** [Add Your Vercel Deployment URL Here]
+**Deployed Website:** (https://brief-ready-project-umber.vercel.app)
 
 **GitHub Repository:** [Add Your GitHub Repository URL Here]
 
